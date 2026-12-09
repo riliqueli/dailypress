@@ -1,0 +1,394 @@
+{
+  "contractVersion": "1.0.0-draft.2",
+  "generatedAt": "2026-12-07T13:14:49.965Z",
+  "fixtures": {
+    "editions": {
+      "projectionEpoch": 1,
+      "from": "2026-12-01",
+      "to": "2026-12-07",
+      "editions": [
+        {
+          "issueDate": "2026-12-07",
+          "columns": {
+            "art": {
+              "column": "art",
+              "claudeGroup": {
+                "primaries": [
+                  {
+                    "docId": "01JF3000000000000000000001",
+                    "repoPath": "艺术指导日报/01-日报/2026-12-07 剪影与结构层次示例.md",
+                    "column": "art",
+                    "source": "claude",
+                    "docKind": "issue",
+                    "issueDate": "2026-12-07",
+                    "title": "剪影与结构层次：概念设计基础拆解",
+                    "excerpt": "大块面决定识别度，中结构决定视觉节奏，细节只服务于焦点。",
+                    "bannerUrl": null,
+                    "pairOfDocId": null,
+                    "pairStatus": "none",
+                    "tags": [
+                      "艺术指导日报",
+                      "剪影构图",
+                      "视觉层次"
+                    ],
+                    "hasMath": true,
+                    "hasCallout": true,
+                    "hasTable": true,
+                    "displayRev": "bc21f3058bd2a85c2c52ccbc16c30569c1e95d890697159237d31261fc60a0a5",
+                    "contentRev": "5cb0a052fa67f407c24d53a64ec4faec9318617b55a02c7122327f740b0cb636",
+                    "deletedAt": null
+                  }
+                ],
+                "deepReadings": [
+                  {
+                    "docId": "01JF3000000000000000000002",
+                    "repoPath": "艺术指导日报/Gemini_深度研读与补充/01-Claude日报深研/2026-12-07 深研 剪影与结构层次示例.md",
+                    "column": "art",
+                    "source": "gemini",
+                    "docKind": "deep_claude",
+                    "issueDate": "2026-12-07",
+                    "title": "2026-12-07 深研：剪影与结构层次",
+                    "excerpt": "从一级外轮廓到中级体块的比例控制与反例对照。",
+                    "bannerUrl": null,
+                    "pairOfDocId": "01JF3000000000000000000001",
+                    "pairStatus": "resolved",
+                    "tags": [
+                      "艺术指导日报",
+                      "剪影构图",
+                      "视觉层次"
+                    ],
+                    "hasMath": false,
+                    "hasCallout": false,
+                    "hasTable": false,
+                    "displayRev": "bc21f3058bd2a85c2c52ccbc16c30569c1e95d890697159237d31261fc60a0a5",
+                    "contentRev": "5cb0a052fa67f407c24d53a64ec4faec9318617b55a02c7122327f740b0cb636",
+                    "deletedAt": null
+                  }
+                ]
+              },
+              "gptGroup": {
+                "primaries": [
+                  {
+                    "docId": "01JF3000000000000000000004",
+                    "repoPath": "艺术指导日报/GPT_示例专栏/每期总结/2026-12-07 示例鉴赏总结.md",
+                    "column": "art",
+                    "source": "gpt",
+                    "docKind": "issue",
+                    "issueDate": "2026-12-07",
+                    "title": "示例艺术鉴赏 2026-12-07｜构图与明暗对比",
+                    "excerpt": "如何用三阶明度在缩略图阶段建立清晰的空间纵深。",
+                    "bannerUrl": null,
+                    "pairOfDocId": null,
+                    "pairStatus": "none",
+                    "tags": [
+                      "艺术指导日报",
+                      "构图"
+                    ],
+                    "hasMath": false,
+                    "hasCallout": false,
+                    "hasTable": false,
+                    "displayRev": "bc21f3058bd2a85c2c52ccbc16c30569c1e95d890697159237d31261fc60a0a5",
+                    "contentRev": "5cb0a052fa67f407c24d53a64ec4faec9318617b55a02c7122327f740b0cb636",
+                    "deletedAt": null
+                  }
+                ],
+                "deepReadings": []
+              },
+              "geminiSupplementGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "readyPrimaryCount": 2,
+              "expectedPrimaryCount": 3
+            },
+            "news": {
+              "column": "news",
+              "claudeGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "gptGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "geminiSupplementGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "readyPrimaryCount": 0,
+              "expectedPrimaryCount": 3
+            },
+            "study": {
+              "column": "study",
+              "claudeGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "gptGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "geminiSupplementGroup": {
+                "primaries": [],
+                "deepReadings": []
+              },
+              "readyPrimaryCount": 0,
+              "expectedPrimaryCount": 3
+            }
+          }
+        }
+      ]
+    },
+    "docDetail": {
+      "docId": "01JF3000000000000000000001",
+      "repoPath": "艺术指导日报/01-日报/2026-12-07 剪影与结构层次示例.md",
+      "column": "art",
+      "source": "claude",
+      "docKind": "issue",
+      "issueDate": "2026-12-07",
+      "title": "剪影与结构层次：概念设计基础拆解",
+      "excerpt": "大块面决定识别度，中结构决定视觉节奏，细节只服务于焦点。",
+      "bannerUrl": null,
+      "pairOfDocId": null,
+      "pairStatus": "none",
+      "tags": [
+        "艺术指导日报",
+        "剪影构图",
+        "视觉层次"
+      ],
+      "hasMath": true,
+      "hasCallout": true,
+      "hasTable": true,
+      "displayRev": "bc21f3058bd2a85c2c52ccbc16c30569c1e95d890697159237d31261fc60a0a5",
+      "contentRev": "5cb0a052fa67f407c24d53a64ec4faec9318617b55a02c7122327f740b0cb636",
+      "deletedAt": null,
+      "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bodyMd": "# 剪影与结构层次：概念设计基础拆解\n\n> [!note] 导读\n> 大块面决定识别度，中结构决定视觉节奏。参考 [[构图参考卡片|构图卡]] 与 [[构图参考卡片#明暗层次]]。\n\n| 层级 | 作用 | 参考 |\n| --- | --- | --- |\n| 一级大块面 | 远距离轮廓识别 | [示例链接](https://example.com/composition) |\n\n公式示例：$WACC = \\frac{E}{V} R_e + \\frac{D}{V} R_d (1 - T_c)$。未解析链接示例 [[待补充笔记]]。\n",
+      "canonicalText": "剪影与结构层次：概念设计基础拆解\n\n导读\n大块面决定识别度，中结构决定视觉节奏。参考 构图卡 与 构图参考卡片。\n\n| 层级 | 作用 | 参考 |\n| --- | --- | --- |\n| 一级大块面 | 远距离轮廓识别 | 示例链接 |\n\n公式示例：$WACC = \\frac{E}{V} Re + \\frac{D}{V} Rd (1 - Tc)$。未解析链接示例 待补充笔记。",
+      "links": [
+        {
+          "occurrenceIdx": 0,
+          "rawTarget": "构图参考卡片",
+          "heading": null,
+          "alias": "构图卡",
+          "status": "resolved",
+          "targetDocId": "01JF3000000000000000000003"
+        },
+        {
+          "occurrenceIdx": 1,
+          "rawTarget": "构图参考卡片",
+          "heading": "明暗层次",
+          "alias": null,
+          "status": "resolved",
+          "targetDocId": "01JF3000000000000000000003"
+        },
+        {
+          "occurrenceIdx": 2,
+          "rawTarget": "待补充笔记",
+          "heading": null,
+          "alias": null,
+          "status": "missing"
+        }
+      ],
+      "backlinks": [
+        {
+          "docId": "01JF3000000000000000000002",
+          "title": "2026-12-07 深研：剪影与结构层次",
+          "column": "art",
+          "source": "gemini",
+          "issueDate": "2026-12-07"
+        }
+      ],
+      "pairedDeepReadings": [
+        {
+          "docId": "01JF3000000000000000000002",
+          "repoPath": "艺术指导日报/Gemini_深度研读与补充/01-Claude日报深研/2026-12-07 深研 剪影与结构层次示例.md",
+          "column": "art",
+          "source": "gemini",
+          "docKind": "deep_claude",
+          "issueDate": "2026-12-07",
+          "title": "2026-12-07 深研：剪影与结构层次",
+          "excerpt": "从一级外轮廓到中级体块的比例控制与反例对照。",
+          "bannerUrl": null,
+          "pairOfDocId": "01JF3000000000000000000001",
+          "pairStatus": "resolved",
+          "tags": [
+            "艺术指导日报",
+            "剪影构图",
+            "视觉层次"
+          ],
+          "hasMath": false,
+          "hasCallout": false,
+          "hasTable": false,
+          "displayRev": "bc21f3058bd2a85c2c52ccbc16c30569c1e95d890697159237d31261fc60a0a5",
+          "contentRev": "5cb0a052fa67f407c24d53a64ec4faec9318617b55a02c7122327f740b0cb636",
+          "deletedAt": null
+        }
+      ],
+      "pairedSourceDoc": null
+    },
+    "search": {
+      "projectionEpoch": 1,
+      "normVersion": "norm_v1",
+      "hits": [
+        {
+          "docId": "01JF3000000000000000000001",
+          "title": "剪影与结构层次：概念设计基础拆解",
+          "column": "art",
+          "source": "claude",
+          "docKind": "issue",
+          "issueDate": "2026-12-07",
+          "snippet": "剪影与结构层次：概念设计基础拆解\n\n导读\n大块面决定识别度，中结构决定视觉节奏。…",
+          "matchRanges": [
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "nextCursor": null
+    },
+    "opsResponse": {
+      "storageEpoch": 1,
+      "headSeq": 42,
+      "results": [
+        {
+          "opId": "01JF3C00000000000000000001",
+          "status": "applied",
+          "seq": 42,
+          "entityRev": 1
+        },
+        {
+          "opId": "01JF3C00000000000000000002",
+          "status": "conflict",
+          "code": "REV_CONFLICT",
+          "serverRev": 2
+        }
+      ]
+    },
+    "syncResponse": {
+      "storageEpoch": 1,
+      "fromSeq": 41,
+      "nextSeq": 42,
+      "headSeq": 42,
+      "hasMore": false,
+      "changes": [
+        {
+          "seq": 42,
+          "entityType": "annotation",
+          "entityId": "01JF3A7X9K2M4N6P8Q0R2S4T6V",
+          "createdAt": "2026-12-07T13:15:00.000Z",
+          "payload": {
+            "id": "01JF3A7X9K2M4N6P8Q0R2S4T6V",
+            "docId": "01JF3000000000000000000001",
+            "kind": "highlight",
+            "anchor": {
+              "contentRev": "5cb0a052fa67f407c24d53a64ec4faec9318617b55a02c7122327f740b0cb636",
+              "exact": "大块面决定识别度",
+              "prefix": "导读\n",
+              "suffix": "，中结构决定视觉节奏。",
+              "startUtf16": 21,
+              "endUtf16": 29
+            },
+            "noteText": "草图阶段优先检查轮廓与体块比例。",
+            "rev": 1,
+            "deletedAt": null,
+            "createdAt": "2026-12-07T13:15:00.000Z",
+            "updatedAt": "2026-12-07T13:15:00.000Z",
+            "writeback": {
+              "jobId": "01JF3D00000000000000000001",
+              "targetRev": 1,
+              "status": "pending",
+              "blockedReason": null,
+              "conflictLocalLine": null,
+              "localLineByteHash": null,
+              "remoteCommitSha": null,
+              "updatedAt": "2026-12-07T13:15:00.000Z"
+            }
+          }
+        }
+      ]
+    },
+    "agentLease": {
+      "writerEpoch": 1,
+      "productionWriteEnabled": false,
+      "disabledReason": "consumer_filter_pending",
+      "jobs": [
+        {
+          "jobId": "01JF3D00000000000000000001",
+          "writerEpoch": 1,
+          "annotationId": "01JF3A7X9K2M4N6P8Q0R2S4T6V",
+          "docId": "01JF3000000000000000000001",
+          "repoId": "owner/example-vault",
+          "repoRef": "refs/heads/main",
+          "repoPath": "艺术指导日报/01-日报/2026-12-07 剪影与结构层次示例.md",
+          "pathVersion": 1,
+          "bucket": "art:claude",
+          "targetRev": 1,
+          "opVersion": 1,
+          "opType": "insert",
+          "expectedContentHash": null,
+          "desiredLineText": "- 2026-12-07 21:15｜「大块面决定识别度」→ 草图阶段优先检查轮廓与体块比例。 ^dr-01JF3A7X9K2M4N6P8Q0R2S4T6V",
+          "desiredContentHash": "9b92d5f38ec8ad557a22ce632d2b34ba93f0367b0b3244b53e8b7e803c7e32bf",
+          "leaseToken": "lease_01JF3D_sample_token_abcdef123456",
+          "leaseExpiresAt": "2026-12-07T13:20:00.000Z"
+        }
+      ]
+    },
+    "agentAck": {
+      "writerEpoch": 1,
+      "leaseToken": "lease_01JF3D_sample_token_abcdef123456",
+      "jobId": "01JF3D00000000000000000001",
+      "targetRev": 1,
+      "outcome": "applied_local",
+      "localLineByteHash": "6599768eaea043912f446d0d5f74cb7a36a259d9ea8462ff8206b9570d2604e4",
+      "localLineContentHash": "9b92d5f38ec8ad557a22ce632d2b34ba93f0367b0b3244b53e8b7e803c7e32bf",
+      "localFileSha256": "97679f89316f593f708766eee0137ab2e4b7bf3eeb3d11631620e7b6e68bede3",
+      "blockEol": "LF",
+      "eofFlag": 1
+    },
+    "digest": {
+      "digestId": "01JF3E00000000000000000001",
+      "localDate": "2026-12-07",
+      "slot": "18:30",
+      "projectionEpoch": 1,
+      "loSeq": 100,
+      "hiSeq": 103,
+      "createdAt": "2026-12-07T10:30:02.000Z",
+      "expiresAt": "2027-01-06T10:30:02.000Z",
+      "items": [
+        {
+          "docId": "01JF3000000000000000000001",
+          "column": "art",
+          "source": "claude",
+          "docKind": "issue",
+          "issueDate": "2026-12-07",
+          "title": "剪影与结构层次：概念设计基础拆解",
+          "excerpt": "大块面决定识别度，中结构决定视觉节奏，细节只服务于焦点。",
+          "deleted": false
+        },
+        {
+          "docId": "01JF3000000000000000000002",
+          "column": "art",
+          "source": "gemini",
+          "docKind": "deep_claude",
+          "issueDate": "2026-12-07",
+          "title": "2026-12-07 深研：剪影与结构层次",
+          "excerpt": "从一级外轮廓到中级体块的比例控制与反例对照。",
+          "deleted": false
+        },
+        {
+          "docId": "01JF3000000000000000000005",
+          "column": "study",
+          "source": "claude",
+          "docKind": "issue",
+          "issueDate": "2026-12-07",
+          "title": "学习日报示例",
+          "excerpt": "金融、美学、哲学、日语四科汇总。",
+          "deleted": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "dailypress",
+  "version": "1.0.0",
+  "description": "Self-hosted editorial daily reader, CJK FTS5 search, spaced-repetition flashcard & highlight review, and byte-preserving Obsidian writeback on Cloudflare Workers + D1 + Durable Objects.",
+  "license": "MIT",
+  "author": "riliqueli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riliqueli/dailypress.git"
+  },
+  "homepage": "https://github.com/riliqueli/dailypress#readme",
+  "bugs": {
+    "url": "https://github.com/riliqueli/dailypress/issues"
+  },
+  "keywords": [
+    "obsidian",
+    "daily-reader",
+    "cloudflare-workers",
+    "cloudflare-d1",
+    "durable-objects",
+    "spaced-repetition",
+    "flashcards",
+    "kindle-highlights",
+    "pwa",
+    "self-hosted"
+  ],
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.base.json && npm --workspace @daily-reader/web run typecheck && tsc -p apps/obsidian-plugin/tsconfig.json",
+    "build:web": "npm --workspace @daily-reader/web run build",
+    "build:plugin": "npm --workspace @daily-reader/obsidian-plugin run build",
+    "build": "npm run typecheck && npm run build:web && npm run build:plugin",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.ts",
+    "test:worker": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/worker/*.test.ts",
+    "test:hygiene": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/oss-hygiene.test.ts",
+    "test:all": "npm test && npm run test:worker",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "npm run build:web && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/dompurify": "^3.0.5",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "diff": "^9.0.0",
+    "esbuild": "^0.28.2",
+    "miniflare": "4.20260730.0",
+    "obsidian": "^1.16.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "wrangler": "^4.171.0",
+    "yaml": "^2.9.1"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "katex": "^0.19.1",
+    "marked": "^18.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "dailypress",
+  "main": "./apps/worker/src/index.ts",
+  "compatibility_date": "2026-11-29",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": false
+    },
+    "traces": {
+      "enabled": false
+    }
+  },
+  "assets": {
+    "directory": "./apps/web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "dailypress-db",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "./apps/worker/migrations"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "READER",
+        "class_name": "ReaderAccountDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "ReaderAccountDO"
+      ]
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "vars": {
+    "REPO_ID": "your-github-username/your-obsidian-vault",
+    "APP_ORIGIN": "https://your-dailypress.workers.dev",
+    "VAPID_SUBJECT": "mailto:you@example.com",
+    "GMAIL_TO": "",
+    "CONSUMER_FILTER_VERIFIED": "false",
+    "WRITEBACK_ENABLED": "false"
+  }
+}

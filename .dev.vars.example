@@ -1,0 +1,22 @@
+# Copy to `.dev.vars` for local `wrangler dev` testing (NEVER commit `.dev.vars`).
+# For production, upload each secret via `npx wrangler secret put <NAME>`.
+
+# Required: >= 32 random chars (e.g. `openssl rand -hex 32`)
+SESSION_HMAC_SECRET=REPLACE_WITH_AT_LEAST_32_RANDOM_CHARS_FOR_SESSIONS
+ADMIN_BOOTSTRAP_SECRET=REPLACE_WITH_AT_LEAST_32_RANDOM_CHARS_FOR_BOOTSTRAP
+
+# Required for GitHub repository sync (read-only fine-grained PAT on your Markdown repo)
+GITHUB_PAT=
+GITHUB_REPOSITORY_ID=
+GITHUB_WEBHOOK_SECRET=
+
+# Optional: Web Push (RFC 8291 VAPID P-256 keys)
+VAPID_PUBLIC_KEY=
+VAPID_PRIVATE_JWK=
+
+# Optional: Daily digest email notifications via Resend (or Cloudflare Email Routing binding)
+MAIL_FROM=
+RESEND_API_KEY=
+
+# Optional: Local-only seeding key for `scripts/seed_d1_local.ts` against localhost
+LOCAL_SEED_KEY=

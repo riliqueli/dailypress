@@ -1,0 +1,23 @@
+export const REVIEW_SCHEMA = [
+  "CREATE TABLE IF NOT EXISTS study_card_catalog (card_id TEXT PRIMARY KEY,doc_id TEXT NOT NULL,deck TEXT NOT NULL,lang TEXT NOT NULL,card_rev TEXT NOT NULL,sort_order INTEGER NOT NULL,catalog_rev INTEGER NOT NULL,active INTEGER NOT NULL DEFAULT 1,updated_at TEXT NOT NULL)",
+  "CREATE INDEX IF NOT EXISTS study_catalog_deck ON study_card_catalog(catalog_rev,active,deck,doc_id,sort_order,card_id)",
+  "CREATE TABLE IF NOT EXISTS srs_states (card_id TEXT PRIMARY KEY,state TEXT NOT NULL,due_at TEXT,interval_days INTEGER NOT NULL,ease REAL NOT NULL,reps INTEGER NOT NULL,lapses INTEGER NOT NULL,last_reviewed_at TEXT,rev INTEGER NOT NULL,resume_state TEXT,updated_at TEXT NOT NULL)",
+  "CREATE INDEX IF NOT EXISTS srs_due ON srs_states(state,due_at,card_id)",
+  "CREATE TABLE IF NOT EXISTS srs_review_log (device_id TEXT NOT NULL,op_id TEXT NOT NULL,card_id TEXT NOT NULL,local_date TEXT NOT NULL,rating INTEGER NOT NULL,was_new INTEGER NOT NULL,prev_interval INTEGER NOT NULL,next_interval INTEGER NOT NULL,reviewed_at TEXT NOT NULL,PRIMARY KEY(device_id,op_id))",
+  "CREATE INDEX IF NOT EXISTS srs_review_day ON srs_review_log(local_date,was_new)",
+  "CREATE TABLE IF NOT EXISTS review_op_receipts (device_id TEXT NOT NULL,op_id TEXT NOT NULL,payload_hash TEXT NOT NULL,result_json TEXT NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(device_id,op_id))",
+  "CREATE TABLE IF NOT EXISTS custom_cards (card_id TEXT PRIMARY KEY,deck TEXT NOT NULL,lang TEXT NOT NULL,front TEXT NOT NULL,back TEXT NOT NULL,extra TEXT,card_rev TEXT NOT NULL,source_type TEXT NOT NULL,source_id TEXT,deleted_at TEXT,rev INTEGER NOT NULL,created_at TEXT NOT NULL,updated_at TEXT NOT NULL)",
+  "CREATE UNIQUE INDEX IF NOT EXISTS custom_source_active ON custom_cards(source_type,source_id) WHERE deleted_at IS NULL AND source_id IS NOT NULL",
+  "CREATE INDEX IF NOT EXISTS custom_deck ON custom_cards(deck,card_id) WHERE deleted_at IS NULL",
+  "CREATE TABLE IF NOT EXISTS kindle_books (book_id TEXT PRIMARY KEY,raw_title TEXT NOT NULL,display_title TEXT NOT NULL,author TEXT NOT NULL,highlight_count INTEGER NOT NULL,last_highlighted_at TEXT,rev INTEGER NOT NULL,created_at TEXT NOT NULL,updated_at TEXT NOT NULL)",
+  "CREATE TABLE IF NOT EXISTS kindle_highlights (highlight_id TEXT PRIMARY KEY,book_id TEXT NOT NULL,text TEXT NOT NULL,note TEXT NOT NULL,note_edited INTEGER NOT NULL,location TEXT,location_type TEXT,highlighted_at TEXT,source_origin TEXT NOT NULL,review_status TEXT NOT NULL,review_count INTEGER NOT NULL,last_reviewed_at TEXT,next_eligible_at TEXT,sample_key TEXT NOT NULL,rev INTEGER NOT NULL,created_at TEXT NOT NULL,updated_at TEXT NOT NULL)",
+  "CREATE INDEX IF NOT EXISTS kindle_highlights_book ON kindle_highlights(book_id,highlight_id)",
+  "CREATE INDEX IF NOT EXISTS kindle_review_due ON kindle_highlights(review_status,next_eligible_at,sample_key,highlight_id)",
+  "CREATE INDEX IF NOT EXISTS kindle_highlights_status ON kindle_highlights(review_status,highlight_id)",
+  "CREATE TABLE IF NOT EXISTS kindle_sources (source_id TEXT PRIMARY KEY,source_origin TEXT NOT NULL,book_source_key TEXT NOT NULL,source_record_key TEXT NOT NULL,book_id TEXT NOT NULL,highlight_id TEXT NOT NULL)",
+  "CREATE TABLE IF NOT EXISTS kindle_import_receipts (device_id TEXT NOT NULL,source_origin TEXT NOT NULL,batch_id TEXT NOT NULL,payload_hash TEXT NOT NULL,result_json TEXT NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(device_id,source_origin,batch_id))",
+  "CREATE TABLE IF NOT EXISTS review_item_meta (item_id TEXT PRIMARY KEY,review_status TEXT NOT NULL,review_count INTEGER NOT NULL,last_reviewed_at TEXT,next_eligible_at TEXT,rev INTEGER NOT NULL,updated_at TEXT NOT NULL)",
+  "CREATE TABLE IF NOT EXISTS daily_review_sets (local_date TEXT NOT NULL,batch_no INTEGER NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(local_date,batch_no))",
+  "CREATE TABLE IF NOT EXISTS daily_review_members (local_date TEXT NOT NULL,batch_no INTEGER NOT NULL,position INTEGER NOT NULL,item_type TEXT NOT NULL,item_id TEXT NOT NULL,action TEXT,rev INTEGER NOT NULL,PRIMARY KEY(local_date,batch_no,position),UNIQUE(local_date,item_type,item_id))",
+  "CREATE INDEX IF NOT EXISTS review_active_annotations ON annotations(id) WHERE deleted_at IS NULL"
+];

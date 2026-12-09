@@ -1,0 +1,10 @@
+{
+  "id": "daily-reader-writeback",
+  "name": "DailyPress Writeback (W1)",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Byte-preserving local writeback bridge for self-hosted DailyPress: safely writes cloud annotations back into original Obsidian Markdown notes without mutating Git state or unrelated lines.",
+  "author": "riliqueli",
+  "authorUrl": "https://github.com/riliqueli",
+  "isDesktopOnly": true
+}

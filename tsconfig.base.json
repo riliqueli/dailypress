@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "types": ["node", "@cloudflare/workers-types"],
+    "lib": ["ES2023", "DOM", "DOM.Iterable"]
+  },
+  "include": ["packages/contract/src/**/*.ts", "packages/parser/src/**/*.ts", "apps/worker/src/**/*.ts", "scripts/claude_feedback_filter.ts", "scripts/seed_d1_local.ts", "tests/**/*.ts"]
+}

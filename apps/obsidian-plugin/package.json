@@ -1,0 +1,9 @@
+{
+  "name": "@daily-reader/obsidian-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.config.mjs"
+  }
+}
