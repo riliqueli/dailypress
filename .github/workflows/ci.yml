@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -30,5 +31,5 @@ jobs:
       - run: npm run test:all
       - name: Run Python companion CLI unit tests
         run: |
-          python -m unittest discover -s tools/kindle_sync -p "test_*.py" -v
-          python -m unittest discover -s tools/auto_sync -p "test_*.py" -v
+          python -B -m unittest discover -s tools/kindle_sync -p "test_*.py" -v
+          python -B -m unittest discover -s tools/auto_sync -p "test_*.py" -v
